@@ -32,7 +32,7 @@
   },
   "homepage": "https://github.com/Timmy1236/Leafy#readme",
   "dependencies": {
-    "@napi-rs/canvas": "^1.2.0",
+    "@napi-rs/canvas": "^1.2.1",
     "better-sqlite3": "^13.2.0",
     "discord.js": "^14.28.1"
   },
@@ -40,7 +40,7 @@
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.15.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
