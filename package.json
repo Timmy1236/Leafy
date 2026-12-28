@@ -34,11 +34,11 @@
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",
     "better-sqlite3": "^13.2.0",
-    "discord.js": "^14.28.1"
+    "discord.js": "^14.29.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.1.0",
+    "@stylistic/eslint-plugin": "^6.1.1",
     "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
